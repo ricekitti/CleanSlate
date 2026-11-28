@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33D9CC"/>
+      <stop offset="1" stop-color="#2173F2"/>
+    </linearGradient>
+    <clipPath id="body"><rect x="100" y="85" width="824" height="824" rx="185"/></clipPath>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect x="100" y="85" width="824" height="824" rx="185" fill="url(#bg)" filter="url(#shadow)"/>
+  <polygon clip-path="url(#body)" points="100,233 553,85 759,85 100,480" fill="#fff" fill-opacity="0.16"/>
+  <g fill="#fff">
+    <path fill-rule="evenodd" d="M335 402h354a52 52 0 0 1 52 52v186a52 52 0 0 1-52 52H335a52 52 0 0 1-52-52V454a52 52 0 0 1 52-52zm0 36a16 16 0 0 0-16 16v186a16 16 0 0 0 16 16h354a16 16 0 0 0 16-16V454a16 16 0 0 0-16-16z"/>
+    <g>
+      <rect x="352" y="472" width="34" height="34" rx="7"/><rect x="409" y="472" width="34" height="34" rx="7"/>
+      <rect x="466" y="472" width="34" height="34" rx="7"/><rect x="523" y="472" width="34" height="34" rx="7"/>
+      <rect x="580" y="472" width="34" height="34" rx="7"/><rect x="637" y="472" width="34" height="34" rx="7"/>
+      <rect x="352" y="529" width="34" height="34" rx="7"/><rect x="409" y="529" width="34" height="34" rx="7"/>
+      <rect x="466" y="529" width="34" height="34" rx="7"/><rect x="523" y="529" width="34" height="34" rx="7"/>
+      <rect x="580" y="529" width="34" height="34" rx="7"/><rect x="637" y="529" width="34" height="34" rx="7"/>
+      <rect x="352" y="586" width="34" height="34" rx="7"/><rect x="409" y="586" width="205" height="34" rx="12"/>
+      <rect x="637" y="586" width="34" height="34" rx="7"/>
+    </g>
+    <path d="M726 190 C734 250 742 258 802 266 C742 274 734 282 726 342 C718 282 710 274 650 266 C710 258 718 250 726 190Z"/>
+    <path fill-opacity="0.85" d="M594 162 C598 192 602 196 632 200 C602 204 598 208 594 238 C590 208 586 204 556 200 C586 196 590 192 594 162Z"/>
+  </g>
+</svg>

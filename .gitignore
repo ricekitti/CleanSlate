@@ -1,0 +1,5 @@
+build/
+.DS_Store
+icon/AppIcon.iconset/
+icon/AppIcon.icns
+icon/icon-1024.png
